@@ -114,10 +114,10 @@ Observable proof (see `Validation and acceptance`):
 Design references: `docs/technical-design.md` §§4, 5, 6.1, 6.2 (the
 `WorkflowAstFacts` layer that carries shadow facts), 6.4, 8, 9.2 (the three
 Claude-compatibility rules), 11.5 (span-mapping invariant), 12.1 (trust
-boundary); `docs/adr/0001-static-analysis-boundary.md`;
-`docs/adr/0002-workflow-body-parser-dialect-scope.md` (ECMAScript dialect, no
-TypeScript-only nodes); `docs/developers-guide.md` "Workflow AST facts" (lines
-83-104); `docs/complexity-antipatterns-and-refactoring-strategies.md`
+boundary); `docs/adrs/adr-0001-static-analysis-boundary.md`;
+`docs/adrs/adr-0002-workflow-body-parser-dialect-scope.md` (ECMAScript dialect,
+no TypeScript-only nodes); `docs/developers-guide.md` "Workflow AST facts"
+(lines 83-104); `docs/complexity-antipatterns-and-refactoring-strategies.md`
 (single-responsibility helpers, extract predicates, files under 400 lines);
 `docs/scripting-standards.md`; `docs/documentation-style-guide.md`;
 `docs/roadmap.md` task 3.1.5 (requires 2.2.4 and 3.1.4, both `[x]`);

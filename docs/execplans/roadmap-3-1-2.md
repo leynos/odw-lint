@@ -46,11 +46,11 @@ canonical order after envelope and metadata diagnostics.
   model / AST facts), §4 (design intent: `odw-lint` owns an SWC-based parser),
   §8 (diagnostic contract), §11.2 (loader parity for trusted fixtures), §11.5
   (span-mapping invariant), §12.1 (trust boundary — never execute source).
-- `docs/adr/0001-static-analysis-boundary.md`: `odw-lint` owns its dual-compat
-  scanning and MUST NOT import ODW's `scanDualCompat`, `loadWorkflowScript`,
-  `createPrimitives`, `validate(source)`, or any ODW module that evaluates or
-  compiles workflow source. Parity is kept via tests against trusted fixtures,
-  not by importing ODW.
+- `docs/adrs/adr-0001-static-analysis-boundary.md`: `odw-lint` owns its
+  dual-compat scanning and MUST NOT import ODW's `scanDualCompat`,
+  `loadWorkflowScript`, `createPrimitives`, `validate(source)`, or any ODW
+  module that evaluates or compiles workflow source. Parity is kept via tests
+  against trusted fixtures, not by importing ODW.
 - `docs/developers-guide.md` §"Tests" (rule catalogue is the source of truth;
   updating a rule's reviewed messages requires updating the catalogue, the
   schema snapshot if `RULE_IDS` changes, the rule page, the index, fixture

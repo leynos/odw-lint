@@ -47,7 +47,7 @@ Hard invariants that must hold throughout implementation.
   Evidence", "Change Quality & Committing", "TypeScript Guidance", "Code Style
   and Structure") and docs/developers-guide.md (build-gate section, lines
   ~209–296). It is NOT part of the linter's static-analysis boundary
-  (docs/adr/0001-static-analysis-boundary.md) and is not described in
+  (docs/adrs/adr-0001-static-analysis-boundary.md) and is not described in
   docs/technical-design.md; those documents were checked and do not constrain
   this change. Do not import it into or from `src/`.
 - Preserve the existing `make review-evidence` exit-code contract exactly:
