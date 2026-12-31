@@ -487,6 +487,10 @@ Use `make lint` for the complete lint gate. It runs both Biome and Oxlint:
 
 - `make biomejs` runs `bun run lint:biome`.
 - `make oxlint` runs `bun run lint:oxlint`.
+- `make yamllint` runs `yamllint --strict` over every tracked YAML file, and
+  `make actionlint` checks the workflows. Put yamllint 1.38.0
+  (`uv tool install 'yamllint==1.38.0'`) and actionlint 1.7.12 on `PATH`; the
+  `Lint` workflow installs them with the shared `install-yaml-lint` action.
 
 Biome enforces the recommended TypeScript lint rules configured in
 `biome.jsonc`. Oxlint loads the `df12-lints` plugin and enforces the local
